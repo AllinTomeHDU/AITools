@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+
+# Runtime data (user-specific)
+ToolsQT/Saved/
+*.ini.bak
+
+# TTS model checkpoints (6GB+, download separately)
+index-tts-2/checkpoints/
+
+# TTS outputs and test audio (generated / LFS-referenced)
+index-tts-2/outputs/
+index-tts-2/tests/*.wav
+index-tts-2/examples/*.wav
+
+# OS
+Thumbs.db
+.DS_Store
+
+SpiderScripts/

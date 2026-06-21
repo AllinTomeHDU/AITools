@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SettingsView</class>
+ <widget class="QWidget" name="SettingsView">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <layout class="QHBoxLayout" name="rootLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QWidget" name="sidebar">
+     <property name="minimumSize"><size><width>170</width><height>0</height></size></property>
+     <property name="maximumSize"><size><width>170</width><height>16777215</height></size></property>
+     <property name="styleSheet">
+      QWidget#sidebar { background: #e8e8e8; }
+      QLabel#sidebarTitle { background: #dcdcdc; color: #333; padding: 14px 20px; border-bottom: 1px solid #ccc; }
+      QListWidget { border: none; background: #f0f0f0; outline: none; }
+      QListWidget::item { padding: 10px 20px; color: #444; }
+      QListWidget::item:selected { background: #c0c0c0; color: #111; font-weight: bold; }
+      QListWidget::item:hover:!selected { background: #e2e2e2; }
+     </property>
+     <layout class="QVBoxLayout" name="sidebarLayout">
+      <property name="spacing"><number>0</number></property>
+      <property name="leftMargin"><number>0</number></property>
+      <property name="topMargin"><number>0</number></property>
+      <property name="rightMargin"><number>0</number></property>
+      <property name="bottomMargin"><number>0</number></property>
+      <item>
+       <widget class="QLabel" name="sidebarTitle">
+        <property name="font">
+         <font><pointsize>20</pointsize><bold>true</bold></font>
+        </property>
+        <property name="text"><string>功能设置</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QListWidget" name="categoryList">
+        <property name="font">
+         <font><family>宋体</family><pointsize>16</pointsize><italic>false</italic></font>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QScrollArea" name="cardScroll">
+     <property name="styleSheet">QScrollArea { border: none; background: #ffffff; }</property>
+     <property name="widgetResizable"><bool>true</bool></property>
+     <widget class="QWidget" name="cardContainer">
+      <property name="styleSheet">background: #ffffff;</property>
+      <layout class="QVBoxLayout" name="cardLayout">
+       <property name="spacing">
+        <number>12</number>
+       </property>
+       <property name="leftMargin">
+        <number>12</number>
+       </property>
+       <property name="topMargin">
+        <number>12</number>
+       </property>
+       <property name="rightMargin">
+        <number>12</number>
+       </property>
+       <property name="bottomMargin">
+        <number>12</number>
+       </property>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

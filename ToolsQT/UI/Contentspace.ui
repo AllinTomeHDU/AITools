@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Contentspace</class>
+ <widget class="QWidget" name="Contentspace">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>600</height></rect>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="leftMargin"><number>0</number></property>
+   <property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property>
+   <property name="bottomMargin"><number>0</number></property>
+   <!-- =============================================================== -->
+   <!--  文本工具栏（默认隐藏，打开文本文件时显示）                         -->
+   <!-- =============================================================== -->
+   <item>
+    <widget class="QWidget" name="textToolbar">
+     <property name="visible"><bool>false</bool></property>
+     <layout class="QHBoxLayout" name="toolbarLayout">
+      <property name="leftMargin"><number>8</number></property>
+      <property name="topMargin"><number>4</number></property>
+      <property name="rightMargin"><number>8</number></property>
+      <property name="bottomMargin"><number>4</number></property>
+      <item>
+       <widget class="QPushButton" name="btnAnalyzeText">
+        <property name="text"><string>📝 文本分析</string></property>
+        <property name="toolTip"><string>分析角色信息并配置角色参考音频</string></property>
+        <property name="styleSheet"><string>font-size: 12px; padding: 4px 10px;</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnOptimizeText">
+        <property name="text"><string>✨ 文本优化</string></property>
+        <property name="toolTip"><string>生成有声书对白脚本文件</string></property>
+        <property name="styleSheet"><string>font-size: 12px; padding: 4px 10px;</string></property>
+       </widget>
+      </item>
+      <item><spacer name="toolbarSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+     </layout>
+    </widget>
+   </item>
+   <!-- =============================================================== -->
+   <!--  QStackedWidget（内容区）                                        -->
+   <!-- =============================================================== -->
+   <item>
+    <widget class="QStackedWidget" name="contentStack">
+     <!-- Page 0: 文本编辑器 -->
+     <widget class="QTextEdit" name="textEditor">
+      <property name="placeholderText"><string>打开一个文档以开始编辑…</string></property>
+      <property name="styleSheet"><string>font-size: 14px; QScrollBar:vertical { width: 14px; } QScrollBar::handle:vertical { min-height: 40px; background: #c0c0c0; border-radius: 5px; border: 2px solid transparent; } QScrollBar::handle:vertical:hover { background: #a0a0a0; } QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }</string></property>
+     </widget>
+     <!-- Page 1: 代码查看器 -->
+     <widget class="QTextEdit" name="codeViewer">
+      <property name="readOnly"><bool>true</bool></property>
+      <property name="placeholderText"><string>选择代码文件以查看内容…</string></property>
+      <property name="styleSheet"><string>font-size: 14px; QScrollBar:vertical { width: 14px; } QScrollBar::handle:vertical { min-height: 40px; background: #c0c0c0; border-radius: 5px; border: 2px solid transparent; } QScrollBar::handle:vertical:hover { background: #a0a0a0; } QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }</string></property>
+     </widget>
+     <!-- Page 2: 媒体播放器 -->
+     <widget class="QWidget" name="mediaPage">
+      <layout class="QVBoxLayout" name="mediaLayout">
+       <property name="leftMargin"><number>0</number></property>
+       <property name="topMargin"><number>0</number></property>
+       <property name="rightMargin"><number>0</number></property>
+       <property name="bottomMargin"><number>0</number></property>
+       <item>
+        <widget class="QWidget" name="videoContainer">
+         <property name="sizePolicy"><sizepolicy hsizetype="Expanding" vsizetype="Expanding"><horstretch>1</horstretch><verstretch>1</verstretch></sizepolicy></property>
+         <property name="styleSheet"><string>background: black;</string></property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="mediaLabel">
+         <property name="text"><string/></property>
+         <property name="alignment"><set>Qt::AlignCenter</set></property>
+         <property name="styleSheet"><string>color: #aaa; font-size: 14px; padding: 8px;</string></property>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="controlBar">
+         <item><widget class="QPushButton" name="btnPlay"><property name="text"><string>▶</string></property><property name="fixedWidth"><number>40</number></property></widget></item>
+         <item><widget class="QSlider" name="positionSlider"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+         <item><widget class="QLabel" name="timeLabel"><property name="text"><string>00:00 / 00:00</string></property><property name="styleSheet"><string>color: #aaa; font-size: 12px;</string></property></widget></item>
+         <item><widget class="QPushButton" name="btnSystemPlayer"><property name="text"><string>外部播放器</string></property><property name="fixedWidth"><number>90</number></property><property name="toolTip"><string>用系统默认播放器打开</string></property></widget></item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

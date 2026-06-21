@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>CharacterDubbingCard</class>
+ <widget class="QFrame" name="CharacterDubbingCard">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>360</width><height>52</height></rect>
+  </property>
+  <property name="minimumSize">
+   <size><width>0</width><height>52</height></size>
+  </property>
+  <property name="maximumSize">
+   <size><width>16777215</width><height>52</height></size>
+  </property>
+  <layout class="QVBoxLayout" name="cardLayout">
+   <property name="spacing"><number>2</number></property>
+   <property name="leftMargin"><number>6</number></property>
+   <property name="topMargin"><number>3</number></property>
+   <property name="rightMargin"><number>6</number></property>
+   <property name="bottomMargin"><number>3</number></property>
+   <item>
+    <layout class="QHBoxLayout" name="line1">
+     <property name="spacing"><number>0</number></property>
+     <item>
+      <widget class="QLabel" name="charInfoLabel">
+       <property name="text"><string>角色名：描述</string></property>
+       <property name="textFormat"><enum>Qt::RichText</enum></property>
+       <property name="styleSheet"><string>font-size: 14px; color: #444;</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="line2">
+     <property name="spacing"><number>4</number></property>
+     <item>
+      <widget class="QLabel" name="audioStatusLabel">
+       <property name="text"><string>未选音频</string></property>
+       <property name="styleSheet"><string>color: #888; font-size: 12px;</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="previewBtn">
+       <property name="text"><string>▶</string></property>
+       <property name="toolTip"><string>试听参考音频</string></property>
+       <property name="minimumSize"><size><width>26</width><height>20</height></size></property>
+       <property name="maximumSize"><size><width>26</width><height>20</height></size></property>
+       <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pickAudioBtn">
+       <property name="text"><string>选择参考音频</string></property>
+       <property name="toolTip"><string>选择参考音频文件</string></property>
+       <property name="minimumSize"><size><width>90</width><height>20</height></size></property>
+       <property name="maximumSize"><size><width>90</width><height>20</height></size></property>
+       <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="aiDubbingBtn">
+       <property name="text"><string>AI配音</string></property>
+       <property name="toolTip"><string>AI 根据音色推荐自动选择配音文件</string></property>
+       <property name="minimumSize"><size><width>48</width><height>20</height></size></property>
+       <property name="maximumSize"><size><width>48</width><height>20</height></size></property>
+       <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

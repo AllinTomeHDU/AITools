@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MediaViewer</class>
+ <widget class="QWidget" name="MediaViewer">
+  <layout class="QVBoxLayout" name="mediaLayout">
+   <property name="spacing"><number>0</number></property>
+   <property name="leftMargin"><number>0</number></property>
+   <property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property>
+   <property name="bottomMargin"><number>0</number></property>
+   <item>
+    <widget class="QWidget" name="videoContainer">
+     <property name="sizePolicy"><sizepolicy hsizetype="Expanding" vsizetype="Expanding"><horstretch>1</horstretch><verstretch>1</verstretch></sizepolicy></property>
+     <property name="styleSheet"><string>background: black;</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="mediaLabel">
+     <property name="text"><string></string></property>
+     <property name="alignment"><set>Qt::AlignCenter</set></property>
+     <property name="styleSheet"><string>color: #aaa; font-size: 14px; padding: 8px;</string></property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="controlBar">
+     <property name="spacing"><number>6</number></property>
+     <item><widget class="QPushButton" name="btnPlay"><property name="text"><string>▶</string></property><property name="fixedWidth"><number>40</number></property></widget></item>
+     <item><widget class="QSlider" name="positionSlider"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+     <item><widget class="QLabel" name="timeLabel"><property name="text"><string>00:00 / 00:00</string></property><property name="styleSheet"><string>color: #aaa; font-size: 12px;</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnSystemPlayer"><property name="text"><string>外部播放器</string></property><property name="fixedWidth"><number>90</number></property><property name="toolTip"><string>用系统默认播放器打开</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+</ui>

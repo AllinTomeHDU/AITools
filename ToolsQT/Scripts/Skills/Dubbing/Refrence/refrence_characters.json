@@ -1,0 +1,22 @@
+{
+  "characters": [
+    {
+      "id": 0,
+      "name": "旁白",
+      "description": "故事简介",
+      "voice_speculation": "旁白音色建议（推荐符合文章类型的音色）",
+      "reference_audio": "",
+      "color": "transparent",
+      "enable": true
+    },
+    {
+      "id": 1,
+      "name": "角色姓名",
+      "description": "角色介绍（性别，身份，性格）",
+      "voice_speculation": "角色音色推测（如：低沉男中音、清脆女高音）",
+      "reference_audio": "",
+      "color": "",
+      "enable": true
+    }
+  ]
+}

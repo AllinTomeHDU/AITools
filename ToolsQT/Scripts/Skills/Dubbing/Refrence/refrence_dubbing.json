@@ -1,0 +1,44 @@
+{
+  "_comment": "⚠️ 拆分规则：旁白A → 角色对白 → 旁白B 这种结构，必须拆成 3 个独立条目，不能合并旁白A和旁白B",
+  "source_file": "source.txt",
+  "language": "文本语种（如：中文、英语、日语）",
+  "audio": "",
+  "script": [
+    {
+      "id": 0,
+      "character": "旁白",
+      "emotion": [0, 0, 0, 0, 0, 0, 0, 1.0],
+      "custom_emotion": [0, 0, 0, 0, 0, 0, 0, 1.0],
+      "emotion_audio": "",
+      "text": ["将原文的叙述内容拆分到此处"],
+      "seg_audio": "",
+      "update_time": "",
+      "silent_time": 0.0,
+      "enable": true
+    },
+    {
+      "id": 1,
+      "character": "角色名字（必须和 Characters.json 一致）",
+      "emotion": [0, 0.3, 0, 0, 0, 0, 0, 0.7],
+      "custom_emotion": [0, 0.3, 0, 0, 0, 0, 0, 0.7],
+      "emotion_audio": "",
+      "text": ["角色对白原文"],
+      "seg_audio": "",
+      "update_time": "",
+      "silent_time": 0.3,
+      "enable": true
+    },
+    {
+      "id": 2,
+      "character": "旁白",
+      "emotion": [0, 0, 0, 0, 0, 0, 0, 1.0],
+      "custom_emotion": [0, 0, 0, 0, 0, 0, 0, 1.0],
+      "emotion_audio": "",
+      "text": ["对白之后的旁白叙述，必须拆出来作为独立条目，不能合并到 id=0 中"],
+      "seg_audio": "",
+      "update_time": "",
+      "silent_time": 0.3,
+      "enable": true
+    }
+  ]
+}

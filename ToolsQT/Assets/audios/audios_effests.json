@@ -1,0 +1,7 @@
+[
+  {
+    "voice": "silence_1s",
+    "path": "音效/silence_1s.wav",
+    "description": "时长一秒的静音音效"
+  }
+]
